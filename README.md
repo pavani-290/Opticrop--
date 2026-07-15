@@ -33,6 +33,8 @@ The source code for the application is located in the **5. Project Development P
    ```
    http://127.0.0.1:5000
    ```
+LIVE HOST LINK:https://opticrop-407a.onrender.com
+video demo link:https://drive.google.com/file/d/1xdXYvH0QUK4Vl-5wnG3AjOFu0aa7RV9L/view?usp=sharing
 
 ---
 *Powered by Machine Learning*
